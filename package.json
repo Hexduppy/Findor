@@ -1,0 +1,13 @@
+{
+  "name": "findor-fullstack",
+  "version": "1.0.0",
+  "scripts": {
+    "backend": "cd Findor.Backend && dotnet run --urls http://localhost:5000",
+    "frontend": "cd frontend && npm start",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start:win": "start cmd /k \"cd Findor.Backend && dotnet run --urls http://localhost:5000\" && timeout /t 3 && cd frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
